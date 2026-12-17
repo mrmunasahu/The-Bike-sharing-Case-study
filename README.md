@@ -24,3 +24,5 @@ Multiple Linear Regression model built on the BoomBikes bike-sharing dataset to 
 - Bike Sharing Assignment.ipynb — Full EDA, feature engineering, OLS modeling, VIF/p-value selection, and residual analysis.
 - day.csv & Data Dictionary Bike sharing Asignment.txt — Source dataset and feature dictionary.
 - Linear_MRegression_MSubjective_MQuestions_&_Answers.pdf — Subjective Q&A analysis.
+
+- Bike_Sharing_Case_Study_Presentation.pptx — 6-slide executive PowerPoint deck summarizing EDA, OLS regression (R² = 0.800), residual diagnostics, and recommendations.
